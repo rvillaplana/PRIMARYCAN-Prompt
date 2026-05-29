@@ -1,7 +1,7 @@
 # Prompt for Candidate Analysis in Primary Elections
 
 **Version 3.3** · April 2026
-**License: Creative Commons BY-NC-SA 4.0**
+**License: MIT**
 
 ---
 
